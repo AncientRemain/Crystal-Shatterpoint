@@ -6,4 +6,8 @@
 
 🟢Green-Good placement🟢 If a block has a green border and/or obsidian is highlighted green then that placement is good and will do the small damage to you and heavy damage to your enemy.
 
-All blocks will have a border around them but obsidian will be highlighted when your mouse is hovering over it, this will also show the blast radius of the crystal. This mod might cause minimal performance issues..
+All blocks will have a border around them but obsidian will be highlighted when your mouse is hovering over it, this will also show the blast radius of the crystal. This mod might cause minimal performance issues.
+
+
+LATEST RELEASES WILL ALWAYS BE ON MODRINTH:
+https://modrinth.com/mod/crystal-eye
